@@ -1,0 +1,17 @@
+# OpenClaw workspace — safe sync
+config.yaml
+secrets.env
+*.log
+memory/*.log
+node_modules/
+dist/
+tmp/
+*.tmp
+.DS_Store
+Thumbs.db
+
+# API keys and sensitive configs
+**/*apiKey*
+**/*secret*
+**/*token*
+**/credentials*
